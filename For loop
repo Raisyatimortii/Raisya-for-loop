@@ -1,0 +1,4 @@
+# Menampilkan huruf dalam sebuah string
+nama = "Raisya"
+for huruf in nama:
+    print(huruf)
